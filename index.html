@@ -1,219 +1,266 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Cerrado de Dentro: frutos, bichos e gente do coração do Brasil</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="style.css" rel="stylesheet"/>
+
+<meta content="Conheça as paisagens, os frutos, os animais e os povos do Cerrado de Dentro." name="description"/></head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-
 <header>
-  <div class="wrap">
-    <a class="logo" href="#home">Cerrado de Dentro</a>
-    <nav aria-label="Principal">
-      <a class="page-tab" href="#inicio">Início</a>
-      <a class="page-tab" href="#sobre">O Cerrado</a>
-      <a class="page-tab" href="#explorar">Explorar</a>
-      <a class="page-tab" href="#vida">Vida e preservação</a>
-      <a class="page-tab" href="#cores">Design</a>
-      <a class="page-tab" href="#bastidores">Projeto</a>
-      <a class="page-tab" href="#contato">Contato</a>
-      <a class="page-tab" href="#login">Entrar</a>
-      <button class="btn alt sm" id="abtn" aria-expanded="false" aria-controls="a11y">Acessibilidade</button>
-      <span id="favs" aria-live="polite" title="Itens guardados">♥ 0</span>
-    </nav>
-  </div>
-  <div class="wrap"><div id="a11y" hidden role="group" aria-label="Opções de acessibilidade">
-    <button class="btn alt sm" id="tema" aria-pressed="false">Modo escuro</button>
-    <button class="btn alt sm" id="menos" aria-label="Diminuir o tamanho da letra">A−</button>
-    <button class="btn alt sm" id="mais" aria-label="Aumentar o tamanho da letra">A+</button>
-    <span id="zv" aria-live="polite">100%</span>
-    <button class="btn alt sm" id="hc" aria-pressed="false">Alto contraste</button>
-    <button class="btn alt sm" id="calm" aria-pressed="false">Sem animações</button>
-  </div></div>
+<div class="wrap">
+<a class="logo" href="#home">Cerrado de Dentro</a>
+<nav aria-label="Principal">
+<a class="page-tab" href="#inicio">Início</a>
+<a class="page-tab" href="#sobre">O Cerrado</a>
+<a class="page-tab" href="#explorar">Explorar</a>
+<a class="page-tab" href="#vida">Vida e preservação</a>
+<a class="page-tab" href="#contato">Contato</a>
+<a class="page-tab" href="#login">Entrar</a>
+<button aria-controls="a11y" aria-expanded="false" class="btn alt sm" id="abtn">Acessibilidade</button>
+<span aria-live="polite" id="favs" title="Itens guardados">♥ 0</span>
+</nav>
+</div>
+<div class="wrap"><div aria-label="Opções de acessibilidade" hidden="" id="a11y" role="group">
+<button aria-pressed="false" class="btn alt sm" id="tema">Modo escuro</button>
+<button aria-label="Diminuir o tamanho da letra" class="btn alt sm" id="menos">A−</button>
+<button aria-label="Aumentar o tamanho da letra" class="btn alt sm" id="mais">A+</button>
+<span aria-live="polite" id="zv">100%</span>
+<button aria-pressed="false" class="btn alt sm" id="hc">Alto contraste</button>
+<button aria-pressed="false" class="btn alt sm" id="calm">Sem animações</button>
+</div></div>
 </header>
-
 <div id="conteudo" tabindex="-1">
 <main id="home">
-
-  <section class="hero" data-page="inicio"><div class="wrap">
-    <div>
-      <h1>O Cerrado tem nome, sabor e gente.</h1>
-      <p class="lead">Oi, eu sou Enzo Emerick. Escolhi o Cerrado porque ele costuma ser lembrado só como “mato seco”, e estudando descobri o contrário: é a savana mais biodiversa do planeta e o berço de rios que abastecem o país. Montei este cantinho para contar o que aprendi, sem pressa e sem jargão.</p>
-      <div class="acoes"><a class="btn" href="#explorar">Explorar o Cerrado</a><a class="btn alt" href="#sobre">Conhecer o Cerrado</a></div>
-    </div>
-    <svg viewBox="0 0 300 300" role="img" aria-label="Ilustração de um ipê amarelo em flor">
-      <circle cx="150" cy="150" r="142" fill="var(--card)" stroke="var(--line)" stroke-width="3"/>
-      <path d="M141 262C146 212 138 190 150 150C159 190 156 215 161 262Z" fill="#6B4A2B"/>
-      <g fill="#F2B705"><circle cx="150" cy="105" r="48"/><circle cx="104" cy="132" r="34"/><circle cx="196" cy="132" r="34"/><circle cx="124" cy="82" r="30"/><circle cx="178" cy="80" r="30"/></g>
-      <g fill="#FFD84D"><circle cx="132" cy="112" r="7"/><circle cx="170" cy="96" r="7"/><circle cx="110" cy="140" r="6"/><circle cx="192" cy="136" r="6"/></g>
-      <g fill="#F2B705"><circle cx="90" cy="215" r="5"/><circle cx="210" cy="228" r="5"/><circle cx="120" cy="240" r="4"/></g>
-      <path d="M62 262h176" stroke="var(--verde)" stroke-width="7" stroke-linecap="round"/>
-    </svg>
-  </div></section>
-
-  <section data-page="inicio" aria-labelledby="t-car"><div class="wrap">
-    <h2 id="t-car">Um passeio rápido</h2>
-    <div class="car" role="region" aria-roledescription="carrossel" aria-label="Cenas do Cerrado" id="car">
-      <div id="slides" aria-live="off"></div>
-      <div class="ctrl">
-        <button class="btn alt sm" id="prev">Anterior</button>
-        <button class="btn alt sm" id="next">Próximo</button>
-        <button class="btn alt sm" id="pp">Pausar</button>
-        <div class="dots" id="dots"></div>
-      </div>
-    </div>
-  </div></section>
-
-  <section id="sobre" data-page="sobre" aria-labelledby="t-sobre"><div class="wrap">
-    <h2 id="t-sobre">Por que o Cerrado importa</h2>
-    <p>Ocupa cerca de um quarto do território brasileiro e abriga mais de 12 mil espécies de plantas. Boa parte da vegetação nativa já virou pasto e lavoura, e por isso conhecer é o primeiro passo para proteger.</p>
-    <div class="ex">
-      <article><h3>Berço das águas</h3><p>De lá nascem rios de grandes bacias, como a do São Francisco e a do Tocantins-Araguaia. Quando o Cerrado perde vegetação, a água sente.</p></article>
-      <article><h3>Floresta de cabeça para baixo</h3><p>Muitas plantas investem nas raízes, que descem metros no solo atrás de água. Por isso o Cerrado é chamado assim: o que é grande fica escondido.</p></article>
-      <article><h3>Gente que cuida</h3><p>Povos indígenas, quilombolas, geraizeiros e apanhadoras de flores conhecem o território e fazem da colheita uma renda que mantém a vegetação em pé.</p></article>
-    </div>
-    <div class="conteudo-extra">
-      <h3>Um território de muitas paisagens</h3>
-      <p>O Cerrado não é igual em todos os lugares. Em algumas áreas, a paisagem é aberta e coberta por gramíneas; em outras, aparecem árvores baixas, arbustos retorcidos, matas próximas aos rios e campos úmidos. Essa variedade cria abrigo e alimento para muitas formas de vida.</p>
-      <h3>Adaptação ao clima</h3>
-      <p>O bioma apresenta uma estação chuvosa e outra mais seca. Muitas espécies desenvolveram características que ajudam a enfrentar esse ciclo, como cascas grossas, raízes profundas e capacidade de rebrotar. O fogo natural também faz parte da dinâmica de algumas áreas, mas queimadas frequentes ou fora de controle podem causar grandes danos.</p>
-      <h3>Por que conhecer faz diferença?</h3>
-      <p>Conhecer as espécies, os rios e as comunidades do Cerrado ajuda a entender como nossas escolhas afetam o ambiente. A conservação depende de informação, planejamento, respeito aos povos do território e uso responsável dos recursos naturais.</p>
-    </div>
-  </div></section>
-
-  <section id="explorar" data-page="explorar" aria-labelledby="t-exp"><div class="wrap">
-    <h2 id="t-exp">Explore e guarde seus favoritos</h2>
-    <p>Escolha uma aba ou digite uma palavra. O botão “Guardar” lembra do que você curtiu, mesmo se você fechar a página.</p>
-    <label for="q">Pesquisar (ex.: fruto, água, raiz)</label>
-    <input id="q" type="search" autocomplete="off">
-    <div class="tabs" role="tablist" aria-label="Categorias" id="tabs">
-      <button role="tab" data-a="todos" aria-selected="true">Todos</button>
-      <button role="tab" data-a="frutos" aria-selected="false" tabindex="-1">Frutos</button>
-      <button role="tab" data-a="bichos" aria-selected="false" tabindex="-1">Bichos</button>
-      <button role="tab" data-a="gente" aria-selected="false" tabindex="-1">Gente</button>
-    </div>
-    <p id="cont" role="status"></p>
-    <ul class="grid" id="cards"></ul>
-  </div></section>
-
-
-  <section id="vida" data-page="vida" aria-labelledby="t-vida">
-    <div class="wrap">
-      <h2 id="t-vida">Vida e preservação</h2>
-      <p>O Cerrado é uma rede de relações entre plantas, animais, água, solo e pessoas. Preservar esse ambiente significa cuidar de todos esses elementos ao mesmo tempo.</p>
-      <div class="ex">
-        <article><h3>🌱 Plantas nativas</h3><p>Pequizeiros, buritis, ipês, barus e muitas outras espécies oferecem alimento, sombra e abrigo. Suas raízes também ajudam a manter o solo estruturado e a água infiltrada.</p></article>
-        <article><h3>🐾 Animais do bioma</h3><p>Lobo-guará, tamanduá-bandeira, tatu-canastra, ema e inúmeras aves, répteis e insetos participam das relações ecológicas. Cada espécie tem um papel no funcionamento do ambiente.</p></article>
-        <article><h3>💧 Água e solo</h3><p>A vegetação nativa contribui para proteger nascentes, margens de rios e áreas de recarga. O solo saudável permite que a água da chuva infiltre e abasteça córregos e aquíferos.</p></article>
-      </div>
-      <h3 class="subtitulo">Ameaças que merecem atenção</h3>
-      <div class="lista-destaque">
-        <article><strong>Desmatamento</strong><p>A retirada da vegetação nativa fragmenta habitats e reduz os espaços disponíveis para as espécies.</p></article>
-        <article><strong>Queimadas descontroladas</strong><p>O fogo muito frequente ou intenso pode prejudicar plantas, animais, solo e comunidades locais.</p></article>
-        <article><strong>Uso inadequado da água</strong><p>A degradação de nascentes e o consumo sem planejamento afetam rios, veredas e atividades humanas.</p></article>
-        <article><strong>Fragmentação dos habitats</strong><p>Quando áreas naturais ficam isoladas, os animais encontram mais dificuldade para circular, se alimentar e reproduzir.</p></article>
-      </div>
-      <h3 class="subtitulo">Atitudes que ajudam</h3>
-      <ul class="acoes-verdes">
-        <li>Valorizar produtos de origem sustentável e o trabalho de comunidades locais.</li>
-        <li>Evitar colocar fogo em lixo, terrenos ou vegetação.</li>
-        <li>Economizar água e descartar resíduos corretamente.</li>
-        <li>Conhecer parques, reservas e projetos de educação ambiental.</li>
-        <li>Compartilhar informações responsáveis sobre a biodiversidade do Cerrado.</li>
-      </ul>
-      <div class="nota-cerrado">
-        <strong>Você sabia?</strong>
-        <p>O Cerrado é conhecido como uma região de nascentes importantes para diferentes bacias hidrográficas brasileiras. Proteger a vegetação também é uma forma de cuidar da água que chega a cidades, propriedades rurais e comunidades.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="cores" data-page="cores" aria-labelledby="t-cores"><div class="wrap">
-    <h2 id="t-cores">Por que estas cores</h2>
-    <p>A paleta nasceu do próprio Cerrado. As associações abaixo são tendências da psicologia das cores e variam entre culturas, então servem de guia, não de regra.</p>
-    <div class="sws">
-      <div class="sw"><i style="background:var(--pri)"></i><div><strong>Roxo de ipê</strong><br>Criatividade e cuidado. É a cor de ação: botões, links e foco.</div></div>
-      <div class="sw"><i style="background:var(--verde)"></i><div><strong>Verde de mata</strong><br>Natureza, equilíbrio e esperança. Marca frutos e a ideia de preservar.</div></div>
-      <div class="sw"><i style="background:var(--ipe)"></i><div><strong>Amarelo de ipê</strong><br>Otimismo e energia. Só em detalhes, nunca em texto.</div></div>
-      <div class="sw"><i style="background:var(--solo)"></i><div><strong>Terra de solo</strong><br>Calor e atenção. Marca bichos e avisos de erro.</div></div>
-      <div class="sw"><i style="background:var(--bg)"></i><div><strong>Capim claro</strong><br>Fundo calmo, mais gentil para os olhos que o branco puro.</div></div>
-    </div>
-    <h3>Contraste ao vivo (WCAG 2.2)</h3>
-    <p>Mínimos: 4,5:1 para texto comum (AA), 3:1 para texto grande e ícones, 7:1 para AAA. Troque o tema no botão “Acessibilidade” e veja os números mudarem.</p>
-    <div class="tw"><table>
-      <caption class="sr" style="position:absolute;left:-999px">Razões de contraste entre pares de cores do site</caption>
-      <thead><tr><th>Par</th><th>Cores</th><th>Razão</th><th>Resultado</th></tr></thead>
-      <tbody id="tb"></tbody>
-    </table></div>
-  </div></section>
-
-  <section id="bastidores" data-page="bastidores" aria-labelledby="t-bas"><div class="wrap">
-    <h2 id="t-bas">Bastidores: decisões de design</h2>
-    <p>Cada recurso responde a uma das 10 heurísticas de usabilidade de Jakob Nielsen:</p>
-    <ul>
-      <li><strong>Visibilidade do status:</strong> o contador de resultados e o de favoritos atualizam na hora.</li>
-      <li><strong>Controle e liberdade:</strong> dá para pausar o carrossel e desfazer um favorito.</li>
-      <li><strong>Consistência:</strong> botões e links têm sempre a mesma aparência e o mesmo comportamento.</li>
-      <li><strong>Prevenção e recuperação de erros:</strong> mensagens orientam a pessoa quando uma informação precisa ser corrigida.</li>
-      <li><strong>Reconhecimento em vez de memorização:</strong> abas rotuladas e busca com resposta imediata.</li>
-      <li><strong>Acessibilidade:</strong> fonte Atkinson Hyperlegible (criada para leitura de baixa visão), foco visível, teclado completo, modo escuro e alto contraste.</li>
-    </ul>
-  </div></section>
-
-  <section id="contato" data-page="contato" aria-labelledby="t-con"><div class="wrap">
-    <h2 id="t-con">Vamos conversar?</h2>
-    <p>Conte qual fruta você nunca provou ou sugira uma pessoa ou um lugar para entrar no site. Este formulário é uma demonstração: nada é enviado.</p>
-    <form class="f" id="fc" novalidate>
-      <div><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" aria-describedby="e-nome"><span class="err" id="e-nome"></span></div>
-      <div><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="e-email"><span class="err" id="e-email"></span></div>
-      <div><label for="assunto">Assunto</label><select id="assunto"><option>Sugestão de conteúdo</option><option>Dúvida</option><option>Elogio ou crítica</option></select></div>
-      <div><label for="msg">Mensagem</label><textarea id="msg" name="msg" rows="4" aria-describedby="e-msg"></textarea><span class="err" id="e-msg"></span></div>
-      <div><label><input type="checkbox" id="aceito" name="aceito" aria-describedby="e-aceito"> Aceito receber uma resposta deste projeto</label><span class="err" id="e-aceito"></span></div>
-      <button class="btn" type="submit">Enviar mensagem</button>
-      <p id="st" role="status"></p>
-    </form>
-  </div></section>
+<section class="hero" data-page="inicio"><div class="wrap">
+<div>
+<h1>Cerrado de Dentro</h1>
+<p class="lead">Oi, eu sou Enzo Emerick. Escolhi o Cerrado porque ele costuma ser lembrado só como “mato seco”, e estudando descobri o contrário: é a savana mais biodiversa do planeta e o berço de rios que abastecem o país. Montei este cantinho para contar o que aprendi, sem pressa e sem jargão.</p>
+<div class="acoes"><a class="btn" href="#explorar">Explorar o Cerrado</a><a class="btn alt" href="#sobre">Conhecer o Cerrado</a></div>
+</div>
+<img alt="Árvores nativas e campos do Cerrado" class="foto-conteudo" loading="lazy" src="img/cerrado-fitofisionomia.jpg"/>
+</div></section>
+<section aria-labelledby="t-car" data-page="inicio"><div class="wrap">
+<h2 id="t-car">Um passeio pelos ipês e pelo Cerrado</h2>
+<p class="lead">Ipês, veredas e animais que revelam a diversidade do Cerrado.</p>
+<div aria-label="Fotos do Cerrado" aria-roledescription="carrossel" class="carousel slide carousel-fade car-ipe" id="carIpe">
+<div class="carousel-indicators"><button aria-current="true" aria-label="Foto 1: Ipê-rosa no Mato Grosso" data-slide="0" type="button"></button><button aria-label="Foto 2: Ipê-amarelo em flor" data-slide="1" type="button"></button><button aria-label="Foto 3: Ipê-roxo em Brasília" data-slide="2" type="button"></button><button aria-label="Foto 4: Ipê-branco" data-slide="3" type="button"></button><button aria-label="Foto 5: Avenidas de ipê-rosa" data-slide="4" type="button"></button><button aria-label="Foto 6: Araras-azuis no ipê" data-slide="5" type="button"></button><button aria-label="Foto 7: Veredas e buritis" data-slide="6" type="button"></button><button aria-label="Foto 8: Chapada dos Veadeiros" data-slide="7" type="button"></button><button aria-label="Foto 9: Lobo-guará" data-slide="8" type="button"></button><button aria-label="Foto 10: Tamanduá-bandeira" data-slide="9" type="button"></button><button aria-label="Foto 11: Flor do pequizeiro" data-slide="10" type="button"></button><button aria-label="Foto 12: Tucano-toco" data-slide="11" type="button"></button><button aria-label="Foto 13: Nascentes e fervedouros" data-slide="12" type="button"></button><button aria-label="Foto 14: Seriema no campo" data-slide="13" type="button"></button><button aria-label="Foto 15: Entardecer no Cerrado" data-slide="14" type="button"></button></div>
+<div class="carousel-inner"><div class="carousel-item active"><img alt="Ipê-rosa no Mato Grosso" class="d-block w-100" height="933" src="img/055-pink-ip-tree-in-mato-grosso-photo-by.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">1/15</span><h3>Ipê-rosa no Mato Grosso</h3><p>Na seca, o ipê-rosa (<em>Handroanthus impetiginosus</em>) perde todas as folhas e se cobre de flores. Sozinho no campo, vira um farol de cor visível a quilômetros.</p><small><i class="bi bi-camera"></i> Foto: Giles Laurent, CC BY-SA 4.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Ipê-amarelo em flor" class="d-block w-100" height="933" loading="lazy" src="img/ip-amarelo-em-genipapo.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">2/15</span><h3>Ipê-amarelo em flor</h3><p>O ipê-amarelo é a árvore-símbolo do Brasil. Floresce entre agosto e setembro, quando quase nada mais floresce, e alimenta abelhas e beija-flores.</p><small><i class="bi bi-camera"></i> Foto: Santoslu004, CC BY-SA 4.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Ipê-roxo em Brasília" class="d-block w-100" height="933" loading="lazy" src="img/aberta-a-temporada-de-ip-s-roxos-em-bras.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">3/15</span><h3>Ipê-roxo em Brasília</h3><p>As flores do ipê-roxo têm forma de trombeta e se agrupam em cachos. Em Brasília, a florada vira festa: as pessoas param o carro para fotografar.</p><small><i class="bi bi-camera"></i> Foto: Agência Brasília, CC BY 2.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Ipê-branco" class="d-block w-100" height="933" loading="lazy" src="img/ip-branco.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">4/15</span><h3>Ipê-branco</h3><p>O mais raro e rápido de todos: a florada do ipê-branco dura só dois ou três dias. Quando as flores caem, o chão fica parecendo coberto de neve.</p><small><i class="bi bi-camera"></i> Foto: Ibirapuera, CC BY-SA 4.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Avenidas de ipê-rosa" class="d-block w-100" height="933" loading="lazy" src="img/ip-rosa-na-l2-norte.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">5/15</span><h3>Avenidas de ipê-rosa</h3><p>Muitas cidades do Cerrado plantam ipês nas ruas. Além de bonitos, eles resistem bem ao calor e à seca e não exigem rega depois de crescidos.</p><small><i class="bi bi-camera"></i> Foto: Willemarcel, CC BY-SA 4.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Araras-azuis no ipê" class="d-block w-100" height="933" loading="lazy" src="img/007-hyacinth-macaw-couple-under-pink-ip.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">6/15</span><h3>Araras-azuis no ipê</h3><p>O ipê é ponto de encontro da fauna. Araras, periquitos e abelhas nativas visitam a árvore florida. A madeira é tão dura que foi muito explorada, por isso proteger os ipês nativos é urgente.</p><small><i class="bi bi-camera"></i> Foto: Giles Laurent, CC BY-SA 4.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Veredas e buritis" class="d-block w-100" height="933" loading="lazy" src="img/buritis-em-veredas.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">7/15</span><h3>Veredas e buritis</h3><p>Onde há buritis costuma haver água por perto: as veredas guardam nascentes que alimentam os rios do Brasil.</p><small><i class="bi bi-camera"></i> Foto: Denis A. C. Conrado · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Chapada dos Veadeiros" class="d-block w-100" height="933" loading="lazy" src="img/chapada-dos-veadeiros-18.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">8/15</span><h3>Chapada dos Veadeiros</h3><p>Cânions, cachoeiras e campos rupestres em Goiás. É Patrimônio Natural da Humanidade pela UNESCO.</p><small><i class="bi bi-camera"></i> Foto: Marcelo Camargo/Agência Brasil, CC BY 3.0 BR · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Lobo-guará" class="d-block w-100" height="933" loading="lazy" src="img/lobo-guar-andando.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">9/15</span><h3>Lobo-guará</h3><p>Símbolo do Cerrado, anda sozinho ao fim do dia e adora o fruto da lobeira, ajudando a espalhar suas sementes.</p><small><i class="bi bi-camera"></i> Foto: Jonathan Wilkins, CC BY-SA 3.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Tamanduá-bandeira" class="d-block w-100" height="933" loading="lazy" src="img/037-giant-anteater-in-encontro-das-guas.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">10/15</span><h3>Tamanduá-bandeira</h3><p>Come até 30 mil formigas e cupins por dia com a língua de 60 cm. Está ameaçado pela perda de habitat e pelas queimadas.</p><small><i class="bi bi-camera"></i> Foto: Giles Laurent, CC BY-SA 4.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Flor do pequizeiro" class="d-block w-100" height="933" loading="lazy" src="img/pequi01.jpg" width="1400"/><div class="car-leg"><span class="badge rounded-pill car-num">11/15</span><h3>Flor do pequizeiro</h3><p>Antes do fruto famoso vem a flor, cheia de estames. Ela abre à noite e é polinizada por morcegos.</p><small><i class="bi bi-camera"></i> Foto: Wikimedia Commons, CC BY-SA 3.0 · Wikimedia Commons</small></div></div><div class="carousel-item"><img alt="Tucano-toco" class="foto-conteudo" loading="lazy" src="img/cerrado-tucano.jpg"/><div class="car-leg"><span class="car-num">12/15</span><h3>Tucano-toco</h3><p>O grande bico ajuda o tucano a alcançar frutos e a regular a temperatura do corpo.</p><small>Imagem ilustrativa gerada por IA · Cerrado de Dentro</small></div></div><div class="carousel-item"><img alt="Nascentes e fervedouros" class="foto-conteudo" loading="lazy" src="img/cerrado-nascente-agua.jpg"/><div class="car-leg"><span class="car-num">13/15</span><h3>Nascentes e fervedouros</h3><p>Águas cristalinas revelam a importância de conservar as áreas de recarga e as veredas.</p><small>Imagem ilustrativa gerada por IA · Cerrado de Dentro</small></div></div><div class="carousel-item"><img alt="Seriema no campo" class="foto-conteudo" loading="lazy" src="img/cerrado-seriema.jpg"/><div class="car-leg"><span class="car-num">14/15</span><h3>Seriema no campo</h3><p>Essa ave de pernas longas percorre os campos em busca de pequenos animais e insetos.</p><small>Imagem ilustrativa gerada por IA · Cerrado de Dentro</small></div></div><div class="carousel-item"><img alt="Entardecer no Cerrado" class="foto-conteudo" loading="lazy" src="img/cerrado-por-do-sol.jpg"/><div class="car-leg"><span class="car-num">15/15</span><h3>Entardecer no Cerrado</h3><p>Na estação seca, o capim dourado e o céu aberto transformam a paisagem.</p><small>Imagem ilustrativa gerada por IA · Cerrado de Dentro</small></div></div></div>
+<button aria-label="Foto anterior" class="carousel-control-prev" type="button">‹</button>
+<button aria-label="Próxima foto" class="carousel-control-next" type="button">›</button>
+</div>
+<button aria-pressed="false" class="btn alt sm mt-3" id="pp" type="button"><i aria-hidden="true" class="bi bi-pause-fill"></i> Pausar</button>
+<h3 class="subtitulo">Conheça os ipês</h3>
+<div class="row g-3 ipes">
+<div class="col-12 col-sm-6 col-xl-3"><article class="ipe-card" style="--c:#F2B705"><img alt="Ipê-amarelo" class="foto-conteudo" loading="lazy" src="img/ip-amarelo-em-genipapo.jpg"/><h4>Ipê-amarelo</h4><p><em>Handroanthus albus</em> e parentes. Floresce de agosto a setembro. Árvore-símbolo nacional desde 1961.</p></article></div>
+<div class="col-12 col-sm-6 col-xl-3"><article class="ipe-card" style="--c:#8E5BB5"><img alt="Ipê-roxo" class="foto-conteudo" loading="lazy" src="img/aberta-a-temporada-de-ip-s-roxos-em-bras.jpg"/><h4>Ipê-roxo</h4><p><em>Handroanthus impetiginosus</em>. Abre a temporada, entre junho e julho. A casca é usada na medicina popular.</p></article></div>
+<div class="col-12 col-sm-6 col-xl-3"><article class="ipe-card" style="--c:#E0609A"><img alt="Ipê-rosa" class="foto-conteudo" loading="lazy" src="img/055-pink-ip-tree-in-mato-grosso-photo-by.jpg"/><h4>Ipê-rosa</h4><p><em>Handroanthus heptaphyllus</em>. Copa larga e muito florida, comum em praças e avenidas.</p></article></div>
+<div class="col-12 col-sm-6 col-xl-3"><article class="ipe-card" style="--c:#D9D9D9"><img alt="Ipê-branco" class="foto-conteudo" loading="lazy" src="img/ip-branco.jpg"/><h4>Ipê-branco</h4><p><em>Tabebuia roseoalba</em>. Floresce por último, em setembro, e a florada dura só de 2 a 3 dias.</p></article></div>
+</div>
+<div class="nota-cerrado"><strong><i aria-hidden="true" class="bi bi-lightbulb"></i> Por que florescem na seca?</strong><p>Sem folhas, as flores ficam expostas e fáceis de achar para abelhas e aves. As sementes, leves e com asas, ficam prontas antes da chuva e voam com o vento para germinar quando a água volta.</p></div>
+</div></section><section data-page="inicio"><div class="wrap"><h2>Mais retratos do Cerrado</h2><div class="galeria"><figure><img alt="Tucano-toco" class="foto-conteudo" loading="lazy" src="img/cerrado-tucano.jpg"/><figcaption>Tucano-toco</figcaption></figure><figure><img alt="Água que nasce no Cerrado" class="foto-conteudo" loading="lazy" src="img/cerrado-nascente-agua.jpg"/><figcaption>Água que nasce no Cerrado</figcaption></figure><figure><img alt="Pequi" class="foto-conteudo" loading="lazy" src="img/cerrado-pequi-fruto.jpg"/><figcaption>Pequi</figcaption></figure><figure><img alt="Seriema" class="foto-conteudo" loading="lazy" src="img/cerrado-seriema.jpg"/><figcaption>Seriema</figcaption></figure><figure><img alt="Flores sempre-vivas" class="foto-conteudo" loading="lazy" src="img/cerrado-sempre-vivas.jpg"/><figcaption>Flores sempre-vivas</figcaption></figure><figure><img alt="Pôr do sol" class="foto-conteudo" loading="lazy" src="img/cerrado-por-do-sol.jpg"/><figcaption>Pôr do sol</figcaption></figure></div></div></section>
+<section aria-labelledby="t-sobre" data-page="sobre" id="sobre"><div class="wrap">
+<h2 id="t-sobre">Por que o Cerrado importa</h2>
+<p>Ocupa cerca de um quarto do território brasileiro e abriga mais de 12 mil espécies de plantas. Boa parte da vegetação nativa já virou pasto e lavoura, e por isso conhecer é o primeiro passo para proteger.</p>
+<div class="ex">
+<article><img alt="Berço das águas" class="foto-conteudo" loading="lazy" src="img/buritis-em-veredas.jpg"/><h3>Berço das águas</h3><p>De lá nascem rios de grandes bacias, como a do São Francisco e a do Tocantins-Araguaia. Quando o Cerrado perde vegetação, a água sente.</p></article>
+<article><img alt="Floresta de cabeça para baixo" class="foto-conteudo" loading="lazy" src="img/cerrado-fitofisionomia.jpg"/><h3>Floresta de cabeça para baixo</h3><p>Muitas plantas investem nas raízes, que descem metros no solo atrás de água. Por isso o Cerrado é chamado assim: o que é grande fica escondido.</p></article>
+<article><img alt="Gente que cuida" class="foto-conteudo" loading="lazy" src="img/cerrado-capim-dourado.jpg"/><h3>Gente que cuida</h3><p>Povos indígenas, quilombolas, geraizeiros e apanhadoras de flores conhecem o território e fazem da colheita uma renda que mantém a vegetação em pé.</p></article>
+</div>
+<div class="conteudo-extra">
+<h3>Um território de muitas paisagens</h3>
+<p>O Cerrado não é igual em todos os lugares. Em algumas áreas, a paisagem é aberta e coberta por gramíneas; em outras, aparecem árvores baixas, arbustos retorcidos, matas próximas aos rios e campos úmidos. Essa variedade cria abrigo e alimento para muitas formas de vida.</p>
+<h3>Adaptação ao clima</h3>
+<p>O bioma apresenta uma estação chuvosa e outra mais seca. Muitas espécies desenvolveram características que ajudam a enfrentar esse ciclo, como cascas grossas, raízes profundas e capacidade de rebrotar. O fogo natural também faz parte da dinâmica de algumas áreas, mas queimadas frequentes ou fora de controle podem causar grandes danos.</p>
+<h3>Por que conhecer faz diferença?</h3>
+<p>Conhecer as espécies, os rios e as comunidades do Cerrado ajuda a entender como nossas escolhas afetam o ambiente. A conservação depende de informação, planejamento, respeito aos povos do território e uso responsável dos recursos naturais.</p>
+</div>
+</div></section>
+<section aria-labelledby="t-aprofundado" data-page="sobre"><div class="wrap"><h2 id="t-aprofundado">Entendendo o Cerrado por dentro</h2><article class="bloco-editorial"><img alt="Onde fica e qual é o seu tamanho" class="foto-conteudo" loading="lazy" src="img/cerrado-guimaraes.jpg"/><div><h3>Onde fica e qual é o seu tamanho</h3><p>
+                Localizado no coração do Brasil, o Cerrado cobre cerca de 
+                <strong>2 milhões de quilômetros quadrados</strong> —
+                aproximadamente 24% de todo o país. Ele se estende por Goiás, Tocantins, Mato
+                Grosso, Mato Grosso do Sul, Minas Gerais, Bahia, Maranhão, Piauí, Distrito Federal
+                e trechos de São Paulo, Paraná e Rondônia.
+              </p><p>
+                Por estar bem no centro, o Cerrado faz fronteira com quase todos os outros biomas
+                brasileiros: Amazônia ao norte, Caatinga a nordeste, Mata Atlântica a leste e
+                sudeste, e Pantanal a sudoeste. Essa posição única cria zonas de transição ricas em
+                espécies e transforma o Cerrado em um grande corredor ecológico natural.
+              </p></div></article><article class="bloco-editorial"><img alt="O solo, as raízes e a adaptação ao clima" class="foto-conteudo" loading="lazy" src="img/cerrado-fitofisionomia.jpg"/><div><h3>O solo, as raízes e a adaptação ao clima</h3><p>
+                O solo do Cerrado é antigo, profundo, bem drenado e naturalmente ácido, com baixa
+                fertilidade superficial e alta concentração de alumínio. Para viver ali, as plantas
+                desenvolveram estratégias impressionantes: cascas grossas que funcionam como isolante
+                térmico, folhas duras que perdem pouca água e raízes profundas que alcançam o lençol
+                freático mesmo no auge da seca.
+              </p><p>
+                Muitas espécies também possuem órgãos subterrâneos chamados 
+                <strong>xilopódios</strong>, que armazenam água e
+                nutrientes. Graças a eles, após o fogo natural causado por raios no fim da seca, a
+                vegetação consegue rebrotar rapidamente. Porém, queimadas criminosas, muito
+                frequentes ou fora de época destroem sementes, matam animais e empobrecem o solo.
+              </p></div></article><article class="bloco-editorial"><img alt="A caixa-d’água do Brasil: bacias e aquíferos" class="foto-conteudo" loading="lazy" src="img/cerrado-nascente-agua.jpg"/><div><h3>A caixa-d’água do Brasil: bacias e aquíferos</h3><p>
+                O Cerrado é responsável por abastecer 
+                <strong>8 das 12 grandes regiões hidrográficas</strong> 
+                do Brasil: São Francisco, Tocantins-Araguaia, Paraná, Paraguai, Parnaíba, Atlântico
+                Nordeste Ocidental, Atlântico Leste e até afluentes da Bacia Amazônica. Grande parte
+                da água que gera energia hidrelétrica, irriga lavouras e chega às torneiras de
+                milhões de brasileiros nasce nos campos e veredas do Cerrado.
+              </p><p>
+                No subsolo, as raízes profundas abrem caminhos para a água da chuva infiltrar
+                devagar, recarregando três gigantescos reservatórios subterrâneos: os aquíferos 
+                <strong>Guarani, Bambuí e Urucuia</strong>. Quando a
+                vegetação nativa é substituída por solo compactado, a chuva escorre rápido pela
+                superfície, causando erosão e secando nascentes.
+              </p></div></article><article class="bloco-editorial"><img alt="Um hotspot mundial de biodiversidade" class="foto-conteudo" loading="lazy" src="img/cerrado-tucano.jpg"/><div><h3>Um hotspot mundial de biodiversidade</h3><p>
+                O Cerrado abriga cerca de <strong>5% de todas as espécies do planeta</strong> 
+                e quase um terço da biodiversidade brasileira. São mais de 12 mil espécies de
+                plantas — sendo mais de 4.400 endêmicas, que não existem em nenhum outro lugar do
+                mundo —, além de aproximadamente 850 espécies de aves, 250 de mamíferos, 260 de
+                répteis, 200 de anfíbios e mais de 1.200 espécies de peixes.
+              </p><p>
+                Por combinar altíssima riqueza biológica com rápida perda de habitat, o bioma é
+                classificado internacionalmente como um dos 36 
+                <strong>hotspots de biodiversidade</strong>, ou seja,
+                uma área prioritária para conservação no planeta.
+              </p></div></article><article class="bloco-editorial"><img alt="Povos tradicionais e economia da sociobiodiversidade" class="foto-conteudo" loading="lazy" src="img/cerrado-sempre-vivas.jpg"/><div><h3>Povos tradicionais e economia da sociobiodiversidade</h3><p>
+                Mais de 80 etnias indígenas — como Xavante, Kraô, Karajá e Xerente — vivem no
+                Cerrado há milhares de anos, ao lado de comunidades quilombolas, geraizeiros,
+                vazanteiros, quebradeiras de coco babaçu e apanhadoras de flores sempre-vivas.
+              </p><p>
+                Essas comunidades mostram na prática que é possível gerar renda mantendo o Cerrado
+                em pé: a colheita sustentável de pequi, baru, buriti, mangaba, cagaita e
+                capim-dourado fortalece a cultura local, alimenta cidades e protege nascentes e
+                matas nativas.
+              </p></div></article></div></section><section aria-labelledby="t-num" data-page="sobre"><div class="wrap">
+<h2 id="t-num">O Cerrado em números</h2>
+<div class="row g-3 numeros">
+<div class="col-6 col-lg-3"><div class="num"><strong>2 milhões km²</strong><span>de área original, cerca de 24% do Brasil</span></div></div>
+<div class="col-6 col-lg-3"><div class="num"><strong>+12 mil</strong><span>espécies de plantas, 40% só existem aqui</span></div></div>
+<div class="col-6 col-lg-3"><div class="num"><strong>8 de 12</strong><span>grandes bacias hidrográficas do país nascem ou passam nele</span></div></div>
+<div class="col-6 col-lg-3"><div class="num"><strong>~50%</strong><span>da vegetação nativa já foi convertida em pasto e lavoura</span></div></div>
+</div>
+<h3 class="subtitulo">As paisagens do Cerrado</h3>
+<p>Os cientistas chamam de fitofisionomias os diferentes “jeitos” do Cerrado. Elas vão do campo aberto à mata fechada:</p>
+<div class="row g-3">
+<div class="col-12 col-md-6 col-xl-4"><article class="ipe-card" style="--c:#D9B45A"><img alt="Campo limpo" class="foto-conteudo" loading="lazy" src="img/cerrado-ema-campo.jpg"/><h4>Campo limpo</h4><p>Quase só capim e ervas, sem árvores. Muito comum nas chapadas e áreas altas.</p></article></div>
+<div class="col-12 col-md-6 col-xl-4"><article class="ipe-card" style="--c:#B8A24A"><img alt="Campo sujo" class="foto-conteudo" loading="lazy" src="img/lobo-guar-andando.jpg"/><h4>Campo sujo</h4><p>Capim com arbustos espalhados. Lugar preferido da ema e do lobo-guará.</p></article></div>
+<div class="col-12 col-md-6 col-xl-4"><article class="ipe-card" style="--c:#7FA35A"><img alt="Cerrado sentido restrito" class="foto-conteudo" loading="lazy" src="img/cerrado-fitofisionomia.jpg"/><h4>Cerrado sentido restrito</h4><p>A imagem clássica: árvores baixas, troncos tortos e casca grossa sobre o capim.</p></article></div>
+<div class="col-12 col-md-6 col-xl-4"><article class="ipe-card" style="--c:#4F7A3E"><img alt="Cerradão" class="foto-conteudo" loading="lazy" src="img/cerrado-mata-galeria.jpg"/><h4>Cerradão</h4><p>Uma floresta de árvores mais altas, com copas que quase se tocam e muita sombra.</p></article></div>
+<div class="col-12 col-md-6 col-xl-4"><article class="ipe-card" style="--c:#3F7A6A"><img alt="Veredas" class="foto-conteudo" loading="lazy" src="img/buritis-em-veredas.jpg"/><h4>Veredas</h4><p>Brejos com fileiras de buritis. Guardam nascentes e são essenciais para a água.</p></article></div>
+<div class="col-12 col-md-6 col-xl-4"><article class="ipe-card" style="--c:#2E5E4A"><img alt="Mata de galeria" class="foto-conteudo" loading="lazy" src="img/cerrado-mata-galeria.jpg"/><h4>Mata de galeria</h4><p>Faixas de floresta acompanhando os rios, como um corredor verde no meio do campo.</p></article></div>
+</div>
+<h3 class="subtitulo">O ano no Cerrado</h3>
+<div class="row g-3">
+<div class="col-12 col-md-6"><article class="lista-destaque m-0 d-block"><article><strong>🌧 Chuvas (outubro a abril)</strong><p>Tudo fica verde, os rios enchem, nascem os filhotes e amadurecem frutos como pequi, cagaita e mangaba.</p></article></article></div>
+<div class="col-12 col-md-6"><article class="lista-destaque m-0 d-block"><article><strong>☀ Seca (maio a setembro)</strong><p>O capim fica dourado, a umidade do ar cai muito e os ipês florescem. É também a época de maior risco de incêndio.</p></article></article></div>
+</div>
+<h3 class="subtitulo">Curiosidades</h3>
+<ul class="acoes-verdes">
+<li>O Cerrado é chamado de <strong>“caixa-d’água do Brasil”</strong>: abastece os aquíferos Guarani, Bambuí e Urucuia.</li>
+<li>Algumas plantas têm raízes que chegam a <strong>mais de 15 metros</strong> de profundidade.</li>
+<li>Muitas sementes só germinam depois de passar pelo calor do fogo natural ou pelo intestino de animais.</li>
+<li>Vivem no bioma cerca de <strong>850 espécies de aves</strong>, 250 de mamíferos e mais de 1.200 de peixes.</li>
+<li>O <strong>capim-dourado</strong>, colhido no Jalapão (TO), vira artesanato famoso que sustenta comunidades quilombolas.</li>
+<li>Brasília, Goiânia e Campo Grande foram construídas em pleno Cerrado.</li>
+</ul>
+<h3 class="subtitulo">Lugares para conhecer</h3>
+<div class="row g-3">
+<div class="col-12 col-md-6 col-xl-3"><article class="ipe-card" style="--c:var(--verde)"><img alt="Chapada dos Veadeiros (GO)" class="foto-conteudo" loading="lazy" src="img/chapada-dos-veadeiros-18.jpg"/><h4>Chapada dos Veadeiros (GO)</h4><p>Cachoeiras, cânions e cristais. Patrimônio Natural da Humanidade.</p></article></div>
+<div class="col-12 col-md-6 col-xl-3"><article class="ipe-card" style="--c:var(--verde)"><img alt="Jalapão (TO)" class="foto-conteudo" loading="lazy" src="img/cerrado-jalapao.jpg"/><h4>Jalapão (TO)</h4><p>Dunas alaranjadas, fervedouros de água cristalina e capim-dourado.</p></article></div>
+<div class="col-12 col-md-6 col-xl-3"><article class="ipe-card" style="--c:var(--verde)"><img alt="Serra da Canastra (MG)" class="foto-conteudo" loading="lazy" src="img/cerrado-serra-canastra.jpg"/><h4>Serra da Canastra (MG)</h4><p>Onde nasce o rio São Francisco e vive o tamanduá-bandeira.</p></article></div>
+<div class="col-12 col-md-6 col-xl-3"><article class="ipe-card" style="--c:var(--verde)"><img alt="Chapada dos Guimarães (MT)" class="foto-conteudo" loading="lazy" src="img/cerrado-guimaraes.jpg"/><h4>Chapada dos Guimarães (MT)</h4><p>Paredões vermelhos, mirantes e o centro geodésico da América do Sul.</p></article></div>
+</div>
+</div></section>
+<section aria-labelledby="t-exp" data-page="explorar" id="explorar"><div class="wrap">
+<h2 id="t-exp">Explore e guarde seus favoritos</h2>
+<p>Escolha uma aba ou digite uma palavra. O botão “Guardar” lembra do que você curtiu, mesmo se você fechar a página.</p>
+<label for="q">Pesquisar (ex.: fruto, água, raiz)</label>
+<input autocomplete="off" id="q" type="search"/>
+<div aria-label="Categorias" class="tabs" id="tabs" role="tablist">
+<button aria-selected="true" data-a="todos" role="tab">Todos</button>
+<button aria-selected="false" data-a="frutos" role="tab" tabindex="-1">Frutos</button>
+<button aria-selected="false" data-a="bichos" role="tab" tabindex="-1">Bichos</button>
+<button aria-selected="false" data-a="gente" role="tab" tabindex="-1">Gente</button>
+</div>
+<p id="cont" role="status"></p>
+<ul class="grid" id="cards"></ul>
+</div></section>
+<section aria-labelledby="t-vida" data-page="vida" id="vida">
+<div class="wrap">
+<h2 id="t-vida">Vida e preservação</h2>
+<p>O Cerrado é uma rede de relações entre plantas, animais, água, solo e pessoas. Preservar esse ambiente significa cuidar de todos esses elementos ao mesmo tempo.</p>
+<div class="ex">
+<article><img alt="🌱 Plantas nativas" class="foto-conteudo" loading="lazy" src="img/pequi01.jpg"/><h3>🌱 Plantas nativas</h3><p>Pequizeiros, buritis, ipês, barus e muitas outras espécies oferecem alimento, sombra e abrigo. Suas raízes também ajudam a manter o solo estruturado e a água infiltrada.</p></article>
+<article><img alt="🐾 Animais do bioma" class="foto-conteudo" loading="lazy" src="img/037-giant-anteater-in-encontro-das-guas.jpg"/><h3>🐾 Animais do bioma</h3><p>Lobo-guará, tamanduá-bandeira, tatu-canastra, ema e inúmeras aves, répteis e insetos participam das relações ecológicas. Cada espécie tem um papel no funcionamento do ambiente.</p></article>
+<article><img alt="💧 Água e solo" class="foto-conteudo" loading="lazy" src="img/buritis-em-veredas.jpg"/><h3>💧 Água e solo</h3><p>A vegetação nativa contribui para proteger nascentes, margens de rios e áreas de recarga. O solo saudável permite que a água da chuva infiltre e abasteça córregos e aquíferos.</p></article>
+</div>
+<h3 class="subtitulo">Ameaças que merecem atenção</h3>
+<div class="lista-destaque">
+<article><strong>Desmatamento</strong><p>A retirada da vegetação nativa fragmenta habitats e reduz os espaços disponíveis para as espécies.</p></article>
+<article><strong>Queimadas descontroladas</strong><p>O fogo muito frequente ou intenso pode prejudicar plantas, animais, solo e comunidades locais.</p></article>
+<article><strong>Uso inadequado da água</strong><p>A degradação de nascentes e o consumo sem planejamento afetam rios, veredas e atividades humanas.</p></article>
+<article><strong>Fragmentação dos habitats</strong><p>Quando áreas naturais ficam isoladas, os animais encontram mais dificuldade para circular, se alimentar e reproduzir.</p></article>
+</div>
+<h3 class="subtitulo">Atitudes que ajudam</h3>
+<ul class="acoes-verdes">
+<li>Valorizar produtos de origem sustentável e o trabalho de comunidades locais.</li>
+<li>Evitar colocar fogo em lixo, terrenos ou vegetação.</li>
+<li>Economizar água e descartar resíduos corretamente.</li>
+<li>Conhecer parques, reservas e projetos de educação ambiental.</li>
+<li>Compartilhar informações responsáveis sobre a biodiversidade do Cerrado.</li>
+</ul>
+<div class="nota-cerrado">
+<strong>Você sabia?</strong>
+<p>O Cerrado é conhecido como uma região de nascentes importantes para diferentes bacias hidrográficas brasileiras. Proteger a vegetação também é uma forma de cuidar da água que chega a cidades, propriedades rurais e comunidades.</p>
+</div>
+</div>
+</section><section data-page="vida"><div class="wrap"><h2>Vida que merece proteção</h2><div class="galeria"><figure><img alt="Tatu-canastra" class="foto-conteudo" loading="lazy" src="img/cerrado-tatu-canastra.jpg"/><figcaption>Tatu-canastra</figcaption></figure><figure><img alt="Nascentes preservadas" class="foto-conteudo" loading="lazy" src="img/cerrado-nascente-agua.jpg"/><figcaption>Nascentes preservadas</figcaption></figure><figure><img alt="Seriema nos campos" class="foto-conteudo" loading="lazy" src="img/cerrado-seriema.jpg"/><figcaption>Seriema nos campos</figcaption></figure></div></div></section>
+<section aria-labelledby="t-con" data-page="contato" id="contato"><div class="wrap">
+<h2 id="t-con">Vamos conversar?</h2>
+<p>Conte qual fruta você nunca provou ou sugira uma pessoa ou um lugar para entrar no site. Este formulário é uma demonstração: nada é enviado.</p>
+<form class="f" id="fc" novalidate="">
+<div><label for="nome">Nome</label><input aria-describedby="e-nome" autocomplete="name" id="nome" name="nome"/><span class="err" id="e-nome"></span></div>
+<div><label for="email">E-mail</label><input aria-describedby="e-email" autocomplete="email" id="email" name="email" type="email"/><span class="err" id="e-email"></span></div>
+<div><label for="assunto">Assunto</label><select id="assunto"><option>Sugestão de conteúdo</option><option>Dúvida</option><option>Elogio ou crítica</option></select></div>
+<div><label for="msg">Mensagem</label><textarea aria-describedby="e-msg" id="msg" name="msg" rows="4"></textarea><span class="err" id="e-msg"></span></div>
+<div><label><input aria-describedby="e-aceito" id="aceito" name="aceito" type="checkbox"/> Aceito receber uma resposta deste projeto</label><span class="err" id="e-aceito"></span></div>
+<button class="btn" type="submit">Enviar mensagem</button>
+<p id="st" role="status"></p>
+</form>
+<img alt="Artesanato de capim-dourado" class="foto-conteudo" loading="lazy" src="img/cerrado-capim-dourado.jpg"/></div></section>
 </main>
-
 <!-- Página de login (visível em #login) -->
-<main id="login" hidden>
-  <section><div class="wrap">
-    <h2>Entrar</h2>
-    <p>Entre para guardar seus favoritos. É uma demonstração: nenhuma senha é enviada ou salva.</p>
-    <form class="f box" id="fl" novalidate>
-      <div><label for="lemail">E-mail</label><input id="lemail" name="lemail" type="email" autocomplete="email" aria-describedby="e-lemail"><span class="err" id="e-lemail"></span></div>
-      <div><label for="lsenha">Senha</label><input id="lsenha" name="lsenha" type="password" autocomplete="current-password" aria-describedby="e-lsenha"><span class="err" id="e-lsenha"></span></div>
-      <label><input type="checkbox" id="ver"> Mostrar senha</label>
-      <button class="btn" type="submit">Entrar</button>
-      <p id="lst" role="status"></p>
-      <a href="#home">Voltar para o início</a>
-    </form>
-  </div></section>
+<main hidden="" id="login">
+<section><div class="wrap">
+<h2>Entrar</h2>
+<p>Entre para guardar seus favoritos. É uma demonstração: nenhuma senha é enviada ou salva.</p>
+<form class="f box" id="fl" novalidate="">
+<div><label for="lemail">E-mail</label><input aria-describedby="e-lemail" autocomplete="email" id="lemail" name="lemail" type="email"/><span class="err" id="e-lemail"></span></div>
+<div><label for="lsenha">Senha</label><input aria-describedby="e-lsenha" autocomplete="current-password" id="lsenha" name="lsenha" type="password"/><span class="err" id="e-lsenha"></span></div>
+<label><input id="ver" type="checkbox"/> Mostrar senha</label>
+<button class="btn" type="submit">Entrar</button>
+<p id="lst" role="status"></p>
+<p class="mb-0">Não tem uma conta? <button class="link-btn" id="irCriar" type="button">Criar conta</button></p>
+<a href="#home">Voltar para o início</a>
+</form>
+<form aria-labelledby="t-cad" class="f box" hidden="" id="fcad" novalidate="">
+<h3 class="m-0" id="t-cad">Criar conta</h3>
+<div><label for="cnome">Nome</label><input aria-describedby="e-cnome" autocomplete="name" id="cnome"/><span class="err" id="e-cnome"></span></div>
+<div><label for="cemail">E-mail</label><input aria-describedby="e-cemail" autocomplete="email" id="cemail" type="email"/><span class="err" id="e-cemail"></span></div>
+<div><label for="csenha">Senha (mínimo 6 caracteres)</label><input aria-describedby="e-csenha" autocomplete="new-password" id="csenha" type="password"/><span class="err" id="e-csenha"></span></div>
+<div><label for="cconf">Confirmar senha</label><input aria-describedby="e-cconf" autocomplete="new-password" id="cconf" type="password"/><span class="err" id="e-cconf"></span></div>
+<button class="btn" type="submit">Criar conta</button>
+<p id="cst" role="status"></p>
+<p class="mb-0">Já tem uma conta? <button class="link-btn" id="irEntrar" type="button">Entrar</button></p>
+</form>
+<img alt="Entardecer no Cerrado" class="foto-conteudo" loading="lazy" src="img/cerrado-por-do-sol.jpg"/></div></section>
 </main>
 </div>
-
-<footer><div class="wrap">
-  <h2>Referências e créditos</h2>
-  <ul>
-    <li><a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools</a>: HTML, CSS e JavaScript.</li>
-    <li><a href="https://dschool.stanford.edu/" target="_blank" rel="noopener">Stanford d.school</a>: design centrado nas pessoas.</li>
-    <li><a href="https://www.nngroup.com/articles/ten-usability-heuristics/" target="_blank" rel="noopener">NN/g: 10 heurísticas de usabilidade</a></li>
-    <li><a href="https://www.nngroup.com/articles/author/jakob-nielsen/" target="_blank" rel="noopener">NN/g: artigos de Jakob Nielsen</a></li>
-    <li><a href="https://www.theodinproject.com/" target="_blank" rel="noopener">The Odin Project</a>: boas práticas de front-end.</li>
-    <li><a href="https://www.gov.br/ds/fundamentos-visuais/cores?tab=visao-geral" target="_blank" rel="noopener">Design System do Governo Federal: cores</a></li>
-    <li><a href="https://www.codedex.io/" target="_blank" rel="noopener">Codédex</a>: prática de programação.</li>
-    <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C: WCAG</a> e <a href="https://webaim.org/resources/contrastchecker/" target="_blank" rel="noopener">WebAIM Contrast Checker</a></li>
-  </ul>
-  <p>Projeto final de Desenvolvimento de Interfaces (CEUB). Feito com apoio de IA (Claude, da Anthropic), estudado e revisado por Enzo Emerick. Ilustrações autorais; ícones são emojis do sistema.</p>
-</div></footer>
-
-    <script src="script.js" defer></script>
+<script defer="" src="script.js"></script>
 </body>
 </html>

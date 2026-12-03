@@ -34,6 +34,7 @@ const lum=h=>{const [r,g,b]=[1,3,5].map(i=>{const c=parseInt(h.slice(i,i+2),16)/
 const razao=(a,b)=>{const [x,y]=[lum(a),lum(b)].sort((p,q)=>q-p);return (x+.05)/(y+.05)};
 const PARES=[['Texto principal × fundo','--ink','--bg'],['Texto secundário × cartão','--muted','--card'],['Texto do botão × roxo','--on','--pri'],['Links roxos × fundo','--pri','--bg'],['Verde × fundo','--verde','--bg'],['Terra (avisos) × cartão','--solo','--card'],['Amarelo × fundo (só decoração)','--ipe','--bg']];
 function contraste(){
+  if(!$('#tb'))return;
   const cs=getComputedStyle(R),v=n=>cs.getPropertyValue(n).trim();
   $('#tb').innerHTML=PARES.map(([t,a,b])=>{
     const r=razao(v(a),v(b));
@@ -42,34 +43,27 @@ function contraste(){
   }).join('');
 }
 
-/* ===== Carrossel (imagens em SVG, sem arquivos externos) ===== */
-const CENAS=[
- {t:'Ipê em flor',d:'No fim da seca, os ipês florescem de repente e pintam o Cerrado de amarelo, roxo e rosa.',sky:'#F7D774',sun:'#FFF3C4',h1:'#9BB26B',h2:'#5E8A4A',e:'🌳'},
- {t:'Veredas e buritis',d:'Onde há buritis costuma haver água por perto: as veredas guardam nascentes.',sky:'#9CCDE8',sun:'#FFFFFF',h1:'#7FB08A',h2:'#3F7A52',e:'🌴'},
- {t:'Campo dourado',d:'Na seca o capim dourece, mas por baixo a raiz segue viva.',sky:'#F2B880',sun:'#FFE9B0',h1:'#D9B45A',h2:'#A98532',e:'🌾'},
- {t:'Lobo-guará ao entardecer',d:'Símbolo do Cerrado, o lobo-guará anda sozinho ao fim do dia e adora o fruto da lobeira.',sky:'#8E6FB5',sun:'#FFD27A',h1:'#6D5A8A',h2:'#3E3358',e:'🐺'}
-];
-const svg=c=>`<svg viewBox="0 0 600 240" role="img" aria-label="Ilustração: ${c.t}"><rect width="600" height="240" fill="${c.sky}"/><circle cx="480" cy="70" r="34" fill="${c.sun}"/><path d="M0 170Q150 120 300 165T600 150V240H0Z" fill="${c.h1}"/><path d="M0 205Q180 170 340 205T600 195V240H0Z" fill="${c.h2}"/><text x="140" y="180" font-size="96" aria-hidden="true">${c.e}</text></svg>`;
-$('#slides').innerHTML=CENAS.map((c,i)=>`<figure class="slide" role="group" aria-roledescription="slide" aria-label="${i+1} de ${CENAS.length}">${svg(c)}<figcaption><strong>${c.t}.</strong> ${c.d}</figcaption></figure>`).join('');
-$('#dots').innerHTML=CENAS.map((c,i)=>`<button aria-label="Ir para o slide ${i+1}"></button>`).join('');
-let atual=0,tm,pausado=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ===== Carrossel em JavaScript puro ===== */
+let pausado=matchMedia('(prefers-reduced-motion: reduce)').matches,indice=0,temporizador;
+const slides=$$('#carIpe .carousel-item'),indicadores=$$('#carIpe [data-slide]');
 function ir(n){
-  atual=(n+CENAS.length)%CENAS.length;
-  $$('.slide').forEach((s,k)=>s.classList.toggle('on',k===atual));
-  $$('#dots button').forEach((b,k)=>k===atual?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+  indice=(n+slides.length)%slides.length;
+  slides.forEach((el,i)=>el.classList.toggle('active',i===indice));
+  indicadores.forEach((el,i)=>{el.classList.toggle('active',i===indice);if(i===indice)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current')});
 }
-function auto(){ // roda sozinho só se a pessoa permitir (WCAG 2.2.2: poder pausar)
-  clearInterval(tm);
+function auto(){
+  clearInterval(temporizador);
   const toca=!pausado&&!P.calm;
-  if(toca)tm=setInterval(()=>ir(atual+1),6000);
-  $('#pp').textContent=toca?'Pausar':'Reproduzir';
-  $('#slides').setAttribute('aria-live',toca?'off':'polite');
+  if(toca)temporizador=setInterval(()=>ir(indice+1),6500);
+  $('#pp').textContent=toca?'Ⅱ Pausar':'▶ Reproduzir';
+  $('#pp').setAttribute('aria-pressed',!toca);
 }
-$('#prev').onclick=()=>ir(atual-1); $('#next').onclick=()=>ir(atual+1);
 $('#pp').onclick=()=>{pausado=!pausado;auto()};
-$$('#dots button').forEach((b,k)=>b.onclick=()=>ir(k));
-const car=$('#car');
-car.onmouseenter=car.onfocusin=()=>clearInterval(tm); car.onmouseleave=car.onfocusout=auto;
+$('#carIpe .carousel-control-prev').onclick=()=>{ir(indice-1);auto()};
+$('#carIpe .carousel-control-next').onclick=()=>{ir(indice+1);auto()};
+indicadores.forEach(b=>b.onclick=()=>{ir(Number(b.dataset.slide));auto()});
+$('#carIpe').tabIndex=0;
+$('#carIpe').onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();ir(indice+(e.key==='ArrowRight'?1:-1));auto()}};
 
 /* ===== Explorar: abas + pesquisa + favoritos ===== */
 const ITENS=[
@@ -85,12 +79,13 @@ const ITENS=[
  ['Apanhadoras de flores','gente','🌼','Colhem à mão, no tempo certo, flores sempre-vivas: secas, continuam bonitas e viram artesanato.'],
  ['Geraizeiros','gente','🌳','Moradores dos gerais do norte de Minas que plantam e colhem frutos nativos.']
 ];
+const FOTOS_ITENS={"Pequi": "cerrado-pequi-fruto.jpg", "Baru": "cerrado-frutos-nativos.jpg", "Buriti": "buritis-em-veredas.jpg", "Cagaita": "cerrado-cagaita-fruto.jpg", "Lobo-guará": "lobo-guar-andando.jpg", "Tamanduá-bandeira": "037-giant-anteater-in-encontro-das-guas.jpg", "Ema": "cerrado-ema-campo.jpg", "Povos indígenas": "cerrado-fitofisionomia.jpg", "Quilombolas": "cerrado-capim-dourado.jpg", "Apanhadoras de flores": "cerrado-sempre-vivas.jpg", "Geraizeiros": "cerrado-frutos-nativos.jpg"};
 let aba='todos',busca='';
 const favs=new Set(mem.get('favs',[]));
 const sem=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(); // busca sem acento
 function lista(foco){
   const r=ITENS.filter(([n,c,e,t])=>(aba==='todos'||c===aba)&&sem(n+' '+t).includes(sem(busca)));
-  $('#cards').innerHTML=r.map(([n,c,e,t])=>`<li class="item" data-c="${c}"><h3><span aria-hidden="true">${e}</span> ${n}</h3><p>${t}</p><button class="btn alt sm" aria-pressed="${favs.has(n)}" data-n="${n}"><span aria-hidden="true">${favs.has(n)?'♥':'♡'}</span> Guardar</button></li>`).join('');
+  $('#cards').innerHTML=r.map(([n,c,e,t])=>`<li class="item" data-c="${c}"><img class="foto-conteudo" src="img/${FOTOS_ITENS[n]}" alt="${n}" loading="lazy"><h3><span aria-hidden="true">${e}</span> ${n}</h3><p>${t}</p><button class="btn alt sm" aria-pressed="${favs.has(n)}" data-n="${n}"><span aria-hidden="true">${favs.has(n)?'♥':'♡'}</span> Guardar</button></li>`).join('');
   $('#cont').textContent=r.length?`${r.length} resultado(s) na aba “${$('[aria-selected=true]',$('#tabs')).textContent}”.`:'Nada encontrado. Tente outra palavra ou volte para “Todos”.';
   $('#favs').textContent='♥ '+favs.size;
   if(foco)$(`#cards [data-n="${foco}"]`)?.focus();
@@ -138,6 +133,13 @@ $('#fl').onsubmit=e=>{
   if(checar(e.target,[['lemail',v=>EMAIL.test(v.value),'Use um e-mail como nome@exemplo.com.'],['lsenha',v=>v.value.length>=6,'A senha precisa de pelo menos 6 caracteres.']]))
     $('#lst').textContent='Você entrou em modo demonstração: nada foi enviado nem salvo.';
 };
+const troca=cad=>{$('#fl').hidden=cad;$('#fcad').hidden=!cad;$(cad?'#cnome':'#lemail').focus()};
+$('#irCriar').onclick=()=>troca(true); $('#irEntrar').onclick=()=>troca(false);
+$('#fcad').onsubmit=e=>{
+  e.preventDefault(); $('#cst').textContent='';
+  if(checar(e.target,[['cnome',v=>v.value.trim().length>=2,'Escreva seu nome.'],['cemail',v=>EMAIL.test(v.value),'Use um e-mail como nome@exemplo.com.'],['csenha',v=>v.value.length>=6,'A senha precisa de pelo menos 6 caracteres.'],['cconf',v=>v.value===$('#csenha').value&&v.value!=='','As senhas não são iguais.']]))
+    $('#cst').textContent='Conta criada em modo demonstração: nada foi enviado nem salvo.';
+};
 $('#ver').onchange=e=>$('#lsenha').type=e.target.checked?'text':'password';
 
 /* ===== Navegação por abas: cada opção mostra uma página do site ===== */
@@ -148,7 +150,7 @@ function rota(){
   $('#login').hidden = !login;
 
   if (!login) {
-    const paginas = ['inicio','sobre','explorar','vida','cores','bastidores','contato'];
+    const paginas = ['inicio','sobre','explorar','vida','contato'];
     const alvo = paginas.includes(destino) ? destino : destino;
     const existe = document.querySelector(`[data-page="${alvo}"]`);
     const paginaFinal = existe ? alvo : 'inicio';
