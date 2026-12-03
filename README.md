@@ -1,75 +1,61 @@
-# 🌼 Cerrado de Dentro
+# 🌿 Cerrado de Dentro
 
-Frutos, bichos e gente do coração do Brasil.
+> **De fora parece mato seco. De dentro, é a caixa-d'água do Brasil.**
 
-Site educativo e acolhedor sobre o Cerrado brasileiro, feito como projeto final da disciplina Desenvolvimento de Interfaces 2/2026 (CEUB), com o professor Dr. Felipe Batista da Silva.
+Oi, eu sou o Enzo! 👋
 
-Autor: Enzo Emerick
+Este é o **Cerrado de Dentro**, um site que fiz para contar o que aprendi sobre o Cerrado: os frutos, os bichos e a gente que vive no coração do Brasil.
 
-Versão atual: 2.1
-Sobre o projeto
+---
 
-O Cerrado costuma ser lembrado só como "mato seco". O Cerrado de Dentro parte da ideia contrária: o bioma tem nome, sabor e gente. Em vez de um texto distante e enciclopédico, o site apresenta os frutos, os bichos e as comunidades que fazem parte do Cerrado, em primeira pessoa e com linguagem simples, como uma conversa.
+## Como isso começou
 
-O projeto também é uma demonstração de interface acessível. A página Design mostra a paleta de cores, o significado de cada cor e uma tabela de contraste WCAG que é calculada ao vivo no navegador.
+Sempre ouvi falar do Cerrado como "mato seco", meio sem graça perto da Amazônia ou da Mata Atlântica. Quando fui estudar de verdade, descobri que era quase o contrário. Ele é a savana mais biodiversa do planeta e dele nascem rios que abastecem o país inteiro.
 
-Para quem é
+Fiquei com vontade de dividir isso com mais gente. Então montei este cantinho para contar o que aprendi, sem pressa e sem jargão.
 
-Estudantes e pessoas curiosas que querem conhecer o Cerrado, e quem avalia o projeto e quer ver na prática WCAG, heurísticas de Nielsen e psicologia das cores aplicadas a um site real.
+## O que você encontra por aqui
 
-O tema: o Cerrado
+**Um passeio de fotos.** Um carrossel com 15 imagens: ipês de todas as cores, veredas de buriti, araras, lobo-guará, tamanduá-bandeira, a Chapada dos Veadeiros e um entardecer de capim dourado. Tem também um guia rápido dos quatro tipos de ipê e o motivo de eles florescerem justo na seca.
 
-O tema foi escolhido por ser pouco genérico e por render um site humano e cheio de cor.
+**O Cerrado em poucas palavras.** Onde fica, o tamanho (cerca de 2 milhões de km², quase um quarto do Brasil), como as plantas sobrevivem com raízes que descem metros no solo, e as seis paisagens que ele pode ter, do campo aberto à mata fechada. Também conto como é o ano por lá, dividido entre a época das chuvas e a da seca, e deixei algumas curiosidades e lugares para visitar: Chapada dos Veadeiros, Jalapão, Serra da Canastra e Chapada dos Guimarães.
 
-O Cerrado ocupa cerca de um quarto do território brasileiro e abriga mais de 12 mil espécies de plantas. São valores aproximados, que variam um pouco entre as fontes.
-É chamado de berço das águas, porque dele nascem rios de grandes bacias brasileiras.
-É chamado de floresta de cabeça para baixo, porque muitas plantas investem mais nas raízes, que descem metros no solo, do que na parte de cima.
-Boa parte da vegetação nativa já virou pasto e lavoura, por isso conhecer é o primeiro passo para proteger.
+**Uma página para fuçar.** Frutos como pequi, baru, buriti e cagaita. Bichos como o lobo-guará, o tamanduá e a ema. E gente: povos indígenas, quilombolas, geraizeiros e apanhadoras de flores. Dá para filtrar por aba, pesquisar uma palavra (funciona até sem acento) e apertar em **Guardar** nos que você mais gostou. O site lembra dos seus favoritos mesmo se você fechar a página.
 
-O conteúdo do site se divide em três grupos:
+**Um pouco de conversa séria.** Também falo do que ameaça o Cerrado, como desmatamento, queimadas fora de controle, uso sem cuidado da água e habitats cortados em pedaços. E de pequenas atitudes que ajudam: apoiar quem colhe de forma sustentável, não pôr fogo em mato nem em lixo, economizar água.
 
-Frutos: pequi, baru, buriti e cagaita.
-Bichos: lobo-guará, tamanduá-bandeira e ema.
-Gente: povos indígenas, quilombolas, apanhadoras de flores sempre-vivas e geraizeiros.
-Páginas do site
+Se quiser um número que resume tudo: cerca de metade da vegetação nativa do Cerrado já virou pasto ou lavoura. Por isso eu acredito que conhecer é o primeiro passo para proteger.
 
-O site tem uma única página HTML, e o menu troca a seção exibida sem recarregar.
+## O que eu quis fazer de diferente
 
-Início: apresentação em primeira pessoa e carrossel de cenas do Cerrado.
-O Cerrado: três cartões explicativos (berço das águas, raízes, gente que cuida) e textos de apoio.
-Explorar: abas por categoria, busca sem acento e botão "Guardar" para favoritos.
-Vida e preservação: plantas, animais, água, ameaças e atitudes.
-Design: paleta, psicologia das cores e contraste WCAG ao vivo.
-Projeto: decisões de design ligadas às heurísticas de Nielsen.
-Contato: formulário com validação.
-Entrar: página de login.
-Recursos
-Painel de acessibilidade: modo claro/escuro, letra de 100% a 150%, alto contraste e "sem animações", com as escolhas salvas no navegador. A tecla Esc fecha o painel.
-Carrossel com quatro cenas em SVG, botões de anterior, próximo e pausa, e respeito a quem prefere menos movimento.
-Abas de pesquisa e cartões: 11 cartões, busca que ignora acentos e setas do teclado para trocar de aba.
-Favoritos guardados no localStorage, com contador no menu e aviso rápido.
-Cartões explicativos nas páginas O Cerrado e Vida e preservação.
-Formulários de contato e de login com mensagens de erro ao lado do campo. São demonstrações: nada é enviado.
+- **Falar de gente, não só de planta e bicho.** O Cerrado está em pé em grande parte por causa de quem vive nele e colhe do jeito certo. Quis dar espaço para essas pessoas.
+- **Escrever como quem conversa.** Nada de texto de livro didático. Se eu ia explicar, queria que desse para ler tomando um café.
+- **Deixar todo mundo entrar.** O site tem um painel de acessibilidade com modo escuro, letra maior (de 100% a 150%), alto contraste e a opção de desligar as animações. Dá para navegar só com o teclado, e as mensagens de erro nos formulários não dependem só de cor.
+- **Fazer simples.** É só HTML, CSS e JavaScript, sem framework e sem instalar nada. Abre direto no navegador.
 
-Limitações
-O formulário de contato e o login são demonstrações: não há servidor, e nenhum dado é enviado ou guardado.
-Sem internet, as fontes caem para as de reserva, e o layout continua funcionando.
-Os emojis variam de aparência em cada aparelho.
-A navegação só por teclado e com leitor de tela ainda precisa ser testada manualmente.
+## Quer rodar aí?
 
-Próximos passos: página de ajuda, fotografias reais com texto alternativo, teste de usabilidade com pessoas do público e um back-end simples para o contato.
+1. Baixe e extraia a pasta `cerrado-de-dentro`.
+2. Abra o `index.html` no navegador.
 
-Referências
-W3Schools: HTML, CSS e JavaScript
-Stanford d.school: design centrado nas pessoas
-Nielsen Norman Group: 10 heurísticas de usabilidade
-Nielsen Norman Group: artigos de Jakob Nielsen
-The Odin Project
-Design System do Governo Federal: cores
-Codédex
-W3C: WCAG
-WebAIM Contrast Checker
-Google Fonts: Atkinson Hyperlegible e Young Serif
-Contraste ao vivo: a tabela da página Design é recalculada quando o tema muda.
-Rodapé com referências e créditos.
-Extras: link "Pular para o conteúdo", botão "voltar ao topo" e animação suave de entrada
+Pronto, é isso. 🙂
+
+```
+cerrado-de-dentro/
+├── index.html   # o conteúdo das páginas
+├── style.css    # as cores, os temas e o visual
+├── script.js    # carrossel, busca, favoritos, acessibilidade e formulários
+└── img/         # as fotos e ilustrações
+```
+
+## Duas observações de transparência
+
+**Sobre as imagens.** Parte das fotos vem do Wikimedia Commons, com licenças Creative Commons, e o autor de cada uma aparece na legenda do carrossel. 
+
+**Sobre os formulários.** O de contato, o de login e o de criar conta são só demonstração. Nada é enviado, guardado ou processado.
+
+---
+
+Feito com curiosidade e muito respeito pelo Cerrado.
+
+**Enzo Emerick**
