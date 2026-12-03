@@ -2,60 +2,81 @@
 
 > **De fora parece mato seco. De dentro, é a caixa-d'água do Brasil.**
 
-Oi, eu sou o Enzo! 👋
+**Cerrado de Dentro: frutos, bichos e gente do coração do Brasil.**
 
-Este é o **Cerrado de Dentro**, um site que fiz para contar o que aprendi sobre o Cerrado: os frutos, os bichos e a gente que vive no coração do Brasil.
+🔗 **[Ver o site ao vivo](https://emerick-web.github.io/cerrado-de-dentro/)** · 📦 Versão **3.0** · 💻 [Código no GitHub](https://github.com/emerick-web/cerrado-de-dentro)
 
 ---
 
-## Como isso começou
+## O que é
 
-Sempre ouvi falar do Cerrado como "mato seco", meio sem graça perto da Amazônia ou da Mata Atlântica. Quando fui estudar de verdade, descobri que era quase o contrário. Ele é a savana mais biodiversa do planeta e dele nascem rios que abastecem o país inteiro.
+**Cerrado de Dentro** é um site educativo e autoral sobre o Cerrado brasileiro, criado por **Enzo Emerick**. O ponto de partida é simples: o Cerrado costuma ser lembrado só como "mato seco", mas, estudando, o autor descobriu o contrário. É a savana mais biodiversa do planeta e o berço de rios que abastecem o país.
 
-Fiquei com vontade de dividir isso com mais gente. Então montei este cantinho para contar o que aprendi, sem pressa e sem jargão.
+O site reúne esse aprendizado em uma linguagem leve, "sem pressa e sem jargão", com fotos, curiosidades e dados sobre o bioma, seus frutos, seus animais e as pessoas que cuidam dele.
 
-## O que você encontra por aqui
+## O que faz / Para que serve
 
-**Um passeio de fotos.** Um carrossel com 15 imagens: ipês de todas as cores, veredas de buriti, araras, lobo-guará, tamanduá-bandeira, a Chapada dos Veadeiros e um entardecer de capim dourado. Tem também um guia rápido dos quatro tipos de ipê e o motivo de eles florescerem justo na seca.
+O site serve para **apresentar o Cerrado a quem pouco o conhece** e mostrar por que ele importa. Na prática, ele permite:
 
-**O Cerrado em poucas palavras.** Onde fica, o tamanho (cerca de 2 milhões de km², quase um quarto do Brasil), como as plantas sobrevivem com raízes que descem metros no solo, e as seis paisagens que ele pode ter, do campo aberto à mata fechada. Também conto como é o ano por lá, dividido entre a época das chuvas e a da seca, e deixei algumas curiosidades e lugares para visitar: Chapada dos Veadeiros, Jalapão, Serra da Canastra e Chapada dos Guimarães.
+- **Entender o bioma:** onde fica, o tamanho (cerca de 2 milhões de km², ou 24% do Brasil), o solo, as raízes profundas, o clima de chuva e seca e as seis paisagens (campo limpo, campo sujo, cerrado sentido restrito, cerradão, veredas e mata de galeria).
+- **Ver o Cerrado de perto:** um carrossel com 15 fotos (ipês, veredas, araras, lobo-guará, tamanduá-bandeira, Chapada dos Veadeiros, entre outras) e um guia dos quatro tipos de ipê.
+- **Explorar e guardar favoritos:** uma página interativa com frutos (pequi, baru, buriti, cagaita), bichos (lobo-guará, tamanduá-bandeira, ema) e gente (povos indígenas, quilombolas, apanhadoras de flores, geraizeiros), com abas, busca sem acento e botão "Guardar" que lembra as escolhas mesmo depois de fechar a página.
+- **Conhecer lugares:** Chapada dos Veadeiros (GO), Jalapão (TO), Serra da Canastra (MG) e Chapada dos Guimarães (MT).
+- **Entender as ameaças e o que fazer:** desmatamento, queimadas descontroladas, uso inadequado da água e fragmentação de habitats, com atitudes simples que ajudam a preservar.
 
-**Uma página para fuçar.** Frutos como pequi, baru, buriti e cagaita. Bichos como o lobo-guará, o tamanduá e a ema. E gente: povos indígenas, quilombolas, geraizeiros e apanhadoras de flores. Dá para filtrar por aba, pesquisar uma palavra (funciona até sem acento) e apertar em **Guardar** nos que você mais gostou. O site lembra dos seus favoritos mesmo se você fechar a página.
+### Páginas
 
-**Um pouco de conversa séria.** Também falo do que ameaça o Cerrado, como desmatamento, queimadas fora de controle, uso sem cuidado da água e habitats cortados em pedaços. E de pequenas atitudes que ajudam: apoiar quem colhe de forma sustentável, não pôr fogo em mato nem em lixo, economizar água.
+| Página | Conteúdo |
+|---|---|
+| **Início** | Apresentação, carrossel de fotos, guia dos ipês e galeria |
+| **O Cerrado** | Dados, números, paisagens, estações do ano, curiosidades e lugares |
+| **Explorar** | Cards de frutos, bichos e gente, com busca, filtros e favoritos |
+| **Vida e preservação** | Plantas, animais, água e solo, ameaças e atitudes que ajudam |
+| **Contato** | Formulário de demonstração (nada é enviado) |
+| **Entrar** | Login e cadastro de demonstração (nada é enviado ou salvo) |
 
-Se quiser um número que resume tudo: cerca de metade da vegetação nativa do Cerrado já virou pasto ou lavoura. Por isso eu acredito que conhecer é o primeiro passo para proteger.
+## Valor e diferencial
 
-## O que eu quis fazer de diferente
+- **Conteúdo com propósito:** não é só um catálogo bonito. Cada seção liga o bioma à água, à economia local e à conservação, sob a ideia de que *conhecer é o primeiro passo para proteger*.
+- **Gente no centro:** além de plantas e animais, destaca povos indígenas, quilombolas, geraizeiros e apanhadoras de flores, que mostram como gerar renda mantendo o Cerrado em pé.
+- **Acessibilidade de verdade:** painel com modo escuro, ajuste do tamanho da letra (100% a 150%), alto contraste e opção "sem animações". Também há link "Pular para o conteúdo", navegação por teclado (setas no carrossel e nas abas) e validação de formulários com mensagens que não dependem só de cor.
+- **Leve e sem dependências:** feito só com HTML, CSS e JavaScript puro, sem frameworks, sem build e sem servidor. Abre direto no navegador.
+- **Preferências lembradas:** tema, tamanho da letra e favoritos ficam salvos no navegador (`localStorage`), e o site continua funcionando se o navegador bloquear esse recurso.
+- **Transparência nas imagens:** as fotos do Wikimedia Commons trazem autor e licença na legenda, e as imagens geradas por IA são identificadas como ilustrativas.
 
-- **Falar de gente, não só de planta e bicho.** O Cerrado está em pé em grande parte por causa de quem vive nele e colhe do jeito certo. Quis dar espaço para essas pessoas.
-- **Escrever como quem conversa.** Nada de texto de livro didático. Se eu ia explicar, queria que desse para ler tomando um café.
-- **Deixar todo mundo entrar.** O site tem um painel de acessibilidade com modo escuro, letra maior (de 100% a 150%), alto contraste e a opção de desligar as animações. Dá para navegar só com o teclado, e as mensagens de erro nos formulários não dependem só de cor.
-- **Fazer simples.** É só HTML, CSS e JavaScript, sem framework e sem instalar nada. Abre direto no navegador.
+## Como usar
 
-## Quer rodar aí?
+**Online:** acesse [emerick-web.github.io/cerrado-de-dentro](https://emerick-web.github.io/cerrado-de-dentro/). O site é publicado com o GitHub Pages.
 
-1. Baixe e extraia a pasta `cerrado-de-dentro`.
-2. Abra o `index.html` no navegador.
+**No seu computador:**
 
-Pronto, é isso. 🙂
+1. Baixe o repositório (botão **Code → Download ZIP**) e extraia os arquivos.
+2. Abra o arquivo `index.html` no navegador.
+
+Não há instalação nem comandos a rodar.
+
+> **Atenção:** as fotos precisam ficar dentro da pasta `img/`, no mesmo nível do `index.html`. Se a pasta for movida ou renomeada, as imagens deixam de aparecer.
+
+## Estrutura
 
 ```
 cerrado-de-dentro/
-├── index.html   # o conteúdo das páginas
-├── style.css    # as cores, os temas e o visual
-├── script.js    # carrossel, busca, favoritos, acessibilidade e formulários
-└── img/         # as fotos e ilustrações
+├── index.html   # conteúdo e estrutura das páginas
+├── style.css    # visual, paleta de cores e temas (claro, escuro, alto contraste)
+├── script.js    # carrossel, busca, favoritos, acessibilidade, formulários e navegação
+└── img/         # fotos e ilustrações do Cerrado
 ```
 
-## Duas observações de transparência
+## Tecnologias
 
-**Sobre as imagens.** Parte das fotos vem do Wikimedia Commons, com licenças Creative Commons, e o autor de cada uma aparece na legenda do carrossel. 
+HTML5 · CSS3 · JavaScript (vanilla) · Hospedagem no GitHub Pages
 
-**Sobre os formulários.** O de contato, o de login e o de criar conta são só demonstração. Nada é enviado, guardado ou processado.
+Tipografia: Atkinson Hyperlegible (texto) e Young Serif (títulos), com fontes do sistema como alternativa.
 
----
+## Créditos e licenças
 
-Feito com curiosidade e muito respeito pelo Cerrado.
+- **Autoria e conteúdo:** Enzo Emerick.
+- **Fotos:** vários autores via Wikimedia Commons, sob licenças Creative Commons (CC BY, CC BY-SA). Crédito e licença de cada foto aparecem na legenda do carrossel.
+- **Ilustrações:** imagens geradas por IA, indicadas como "ilustrativas" no próprio site.
 
-**Enzo Emerick**
+> Os formulários de contato, login e cadastro são **demonstrações**: nenhum dado é enviado, armazenado ou processado.
